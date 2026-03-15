@@ -1,0 +1,581 @@
+date,state,district,station,pm25,pm10,no2,so2,co,ozone,aqi_category
+2026-02-10,Chhattisgarh,Raipur,Raipur Central,83.05,160.1,46.6,25.95,0.62,19.36,Moderate
+2026-02-10,Chhattisgarh,Raipur,Bhanpuri Industrial,34.0,105.97,40.06,29.78,0.43,68.19,Satisfactory
+2026-02-10,Chhattisgarh,Raipur,Naya Raipur,154.03,186.77,19.09,11.42,0.83,41.49,Very Poor
+2026-02-10,Chhattisgarh,Raipur,Birgaon,91.95,129.43,40.59,9.88,0.81,31.98,Poor
+2026-02-10,Chhattisgarh,Bilaspur,Bilaspur City,95.69,162.8,19.98,23.0,1.23,12.79,Poor
+2026-02-10,Chhattisgarh,Bilaspur,Sipat Thermal,119.17,149.4,13.25,38.21,1.75,58.5,Poor
+2026-02-10,Chhattisgarh,Bilaspur,Tifra,72.22,98.08,44.21,20.41,0.57,39.71,Moderate
+2026-02-10,Chhattisgarh,Bilaspur,Takhatpur,30.33,104.89,22.94,28.19,0.84,41.2,Satisfactory
+2026-02-10,Chhattisgarh,Durg,Bhilai Steel Plant,109.74,140.83,58.48,32.13,1.72,63.69,Poor
+2026-02-10,Chhattisgarh,Durg,Durg City,117.67,192.99,14.42,11.86,0.46,29.52,Poor
+2026-02-10,Chhattisgarh,Durg,Charoda,85.24,121.53,51.44,17.49,0.79,42.56,Moderate
+2026-02-10,Chhattisgarh,Durg,Kumhari,46.84,114.98,13.73,39.54,1.48,21.92,Satisfactory
+2026-02-10,Chhattisgarh,Korba,Korba Town,25.86,94.78,45.34,30.52,1.48,14.44,Good
+2026-02-10,Chhattisgarh,Korba,NTPC Korba,80.56,107.51,53.16,26.82,0.86,13.81,Moderate
+2026-02-10,Chhattisgarh,Korba,BALCO,73.2,112.71,46.48,27.31,1.64,38.33,Moderate
+2026-02-10,Chhattisgarh,Korba,Katghora,43.54,106.33,48.04,24.64,1.48,39.63,Satisfactory
+2026-02-10,Chhattisgarh,Raigarh,Raigarh City,106.02,151.68,11.27,8.78,0.44,48.18,Poor
+2026-02-10,Chhattisgarh,Raigarh,Tamnar Industrial,73.73,124.24,55.38,13.73,0.97,55.33,Moderate
+2026-02-10,Chhattisgarh,Raigarh,Kharsia,60.46,85.08,24.49,10.64,1.7,58.49,Moderate
+2026-02-10,Chhattisgarh,Raigarh,Dharamjaigarh,123.18,195.47,50.18,11.53,1.65,42.36,Very Poor
+2026-02-11,Chhattisgarh,Raipur,Raipur Central,150.15,223.92,25.9,8.85,0.72,35.63,Very Poor
+2026-02-11,Chhattisgarh,Raipur,Bhanpuri Industrial,151.79,223.44,10.35,22.88,0.98,23.33,Very Poor
+2026-02-11,Chhattisgarh,Raipur,Naya Raipur,43.58,83.84,57.15,16.31,1.13,52.18,Satisfactory
+2026-02-11,Chhattisgarh,Raipur,Birgaon,81.36,159.67,58.12,13.81,1.1,28.05,Moderate
+2026-02-11,Chhattisgarh,Bilaspur,Bilaspur City,69.15,91.36,40.48,22.59,0.47,26.72,Moderate
+2026-02-11,Chhattisgarh,Bilaspur,Sipat Thermal,165.78,200.15,17.24,22.13,1.78,24.52,Very Poor
+2026-02-11,Chhattisgarh,Bilaspur,Tifra,129.18,194.88,21.88,30.49,0.91,47.94,Very Poor
+2026-02-11,Chhattisgarh,Bilaspur,Takhatpur,123.2,175.34,14.51,34.24,0.85,21.19,Very Poor
+2026-02-11,Chhattisgarh,Durg,Bhilai Steel Plant,31.32,86.77,43.88,5.58,1.12,23.59,Satisfactory
+2026-02-11,Chhattisgarh,Durg,Durg City,125.0,155.46,44.55,18.54,1.71,18.25,Very Poor
+2026-02-11,Chhattisgarh,Durg,Charoda,77.87,104.67,56.23,35.71,0.76,49.6,Moderate
+2026-02-11,Chhattisgarh,Durg,Kumhari,151.67,204.98,36.48,13.46,0.53,63.83,Very Poor
+2026-02-11,Chhattisgarh,Korba,Korba Town,164.56,222.55,26.95,17.22,1.42,63.83,Very Poor
+2026-02-11,Chhattisgarh,Korba,NTPC Korba,162.5,229.29,42.1,7.94,0.63,63.91,Very Poor
+2026-02-11,Chhattisgarh,Korba,BALCO,119.0,139.55,15.07,28.22,0.41,19.65,Poor
+2026-02-11,Chhattisgarh,Korba,Katghora,110.05,171.57,42.6,12.85,1.4,24.23,Poor
+2026-02-11,Chhattisgarh,Raigarh,Raigarh City,75.44,140.23,42.48,34.72,1.32,44.1,Moderate
+2026-02-11,Chhattisgarh,Raigarh,Tamnar Industrial,39.52,81.58,23.26,13.54,1.76,33.59,Satisfactory
+2026-02-11,Chhattisgarh,Raigarh,Kharsia,163.27,221.14,49.74,22.59,1.21,39.55,Very Poor
+2026-02-11,Chhattisgarh,Raigarh,Dharamjaigarh,55.26,118.61,24.04,5.85,1.3,20.63,Satisfactory
+2026-02-12,Chhattisgarh,Raipur,Raipur Central,170.77,248.01,55.74,17.96,0.42,65.7,Very Poor
+2026-02-12,Chhattisgarh,Raipur,Bhanpuri Industrial,91.37,169.37,58.18,34.86,0.81,33.11,Poor
+2026-02-12,Chhattisgarh,Raipur,Naya Raipur,156.93,195.94,18.47,24.49,1.71,51.76,Very Poor
+2026-02-12,Chhattisgarh,Raipur,Birgaon,113.36,139.19,40.75,39.65,0.6,41.1,Poor
+2026-02-12,Chhattisgarh,Bilaspur,Bilaspur City,160.99,225.44,44.85,29.59,0.9,27.62,Very Poor
+2026-02-12,Chhattisgarh,Bilaspur,Sipat Thermal,150.45,219.06,53.35,36.96,1.12,40.09,Very Poor
+2026-02-12,Chhattisgarh,Bilaspur,Tifra,148.74,207.73,45.1,32.85,1.65,30.28,Very Poor
+2026-02-12,Chhattisgarh,Bilaspur,Takhatpur,83.22,108.85,38.91,6.26,1.05,42.56,Moderate
+2026-02-12,Chhattisgarh,Durg,Bhilai Steel Plant,69.41,124.86,11.53,6.31,1.55,31.61,Moderate
+2026-02-12,Chhattisgarh,Durg,Durg City,44.69,96.03,48.5,12.55,1.27,15.12,Satisfactory
+2026-02-12,Chhattisgarh,Durg,Charoda,33.01,84.89,37.03,27.31,1.42,68.55,Satisfactory
+2026-02-12,Chhattisgarh,Durg,Kumhari,105.03,144.4,49.76,14.48,1.01,14.71,Poor
+2026-02-12,Chhattisgarh,Korba,Korba Town,28.93,106.69,51.8,29.36,0.97,20.4,Good
+2026-02-12,Chhattisgarh,Korba,NTPC Korba,49.25,84.26,37.46,30.01,1.32,26.8,Satisfactory
+2026-02-12,Chhattisgarh,Korba,BALCO,173.0,237.28,37.72,26.41,0.99,24.86,Very Poor
+2026-02-12,Chhattisgarh,Korba,Katghora,80.18,145.65,10.72,9.06,0.46,12.44,Moderate
+2026-02-12,Chhattisgarh,Raigarh,Raigarh City,157.6,219.82,33.71,8.42,1.09,38.41,Very Poor
+2026-02-12,Chhattisgarh,Raigarh,Tamnar Industrial,51.85,97.88,29.93,26.55,1.29,12.72,Satisfactory
+2026-02-12,Chhattisgarh,Raigarh,Kharsia,83.06,140.62,35.16,34.98,1.32,19.78,Moderate
+2026-02-12,Chhattisgarh,Raigarh,Dharamjaigarh,35.94,94.48,11.33,25.5,1.72,44.53,Satisfactory
+2026-02-13,Chhattisgarh,Raipur,Raipur Central,85.17,143.76,32.91,24.1,1.72,33.17,Moderate
+2026-02-13,Chhattisgarh,Raipur,Bhanpuri Industrial,173.98,248.31,19.79,7.43,0.54,11.09,Very Poor
+2026-02-13,Chhattisgarh,Raipur,Naya Raipur,39.64,100.62,13.56,16.16,1.58,11.4,Satisfactory
+2026-02-13,Chhattisgarh,Raipur,Birgaon,151.24,188.15,15.91,29.39,1.28,62.65,Very Poor
+2026-02-13,Chhattisgarh,Bilaspur,Bilaspur City,138.94,207.14,24.1,11.21,1.45,58.41,Very Poor
+2026-02-13,Chhattisgarh,Bilaspur,Sipat Thermal,178.53,223.29,28.6,32.17,0.88,65.85,Very Poor
+2026-02-13,Chhattisgarh,Bilaspur,Tifra,158.05,203.79,47.54,31.41,0.54,64.15,Very Poor
+2026-02-13,Chhattisgarh,Bilaspur,Takhatpur,103.31,172.9,26.0,36.34,0.94,10.65,Poor
+2026-02-13,Chhattisgarh,Durg,Bhilai Steel Plant,165.33,190.81,25.97,38.25,1.73,44.41,Very Poor
+2026-02-13,Chhattisgarh,Durg,Durg City,122.93,169.84,24.66,16.5,1.34,55.14,Very Poor
+2026-02-13,Chhattisgarh,Durg,Charoda,147.69,215.07,14.56,22.3,0.48,42.97,Very Poor
+2026-02-13,Chhattisgarh,Durg,Kumhari,93.44,166.7,27.55,9.1,0.6,55.69,Poor
+2026-02-13,Chhattisgarh,Korba,Korba Town,120.82,146.89,14.21,29.53,0.5,59.31,Very Poor
+2026-02-13,Chhattisgarh,Korba,NTPC Korba,134.47,159.35,14.24,39.53,0.92,32.24,Very Poor
+2026-02-13,Chhattisgarh,Korba,BALCO,150.98,227.82,59.3,31.37,0.93,15.01,Very Poor
+2026-02-13,Chhattisgarh,Korba,Katghora,145.46,198.96,31.21,36.72,0.56,39.56,Very Poor
+2026-02-13,Chhattisgarh,Raigarh,Raigarh City,26.76,74.88,12.82,9.16,0.56,48.95,Good
+2026-02-13,Chhattisgarh,Raigarh,Tamnar Industrial,140.64,195.64,58.11,18.12,0.8,62.12,Very Poor
+2026-02-13,Chhattisgarh,Raigarh,Kharsia,59.66,137.45,10.61,38.95,0.46,63.47,Satisfactory
+2026-02-13,Chhattisgarh,Raigarh,Dharamjaigarh,106.79,186.37,13.69,24.38,1.76,41.39,Poor
+2026-02-14,Chhattisgarh,Raipur,Raipur Central,122.56,184.3,32.73,26.96,1.22,64.07,Very Poor
+2026-02-14,Chhattisgarh,Raipur,Bhanpuri Industrial,32.04,68.9,57.52,36.16,1.04,47.21,Satisfactory
+2026-02-14,Chhattisgarh,Raipur,Naya Raipur,67.99,99.28,33.18,17.37,1.22,14.66,Moderate
+2026-02-14,Chhattisgarh,Raipur,Birgaon,176.03,255.2,44.91,23.76,0.83,58.83,Very Poor
+2026-02-14,Chhattisgarh,Bilaspur,Bilaspur City,131.13,160.89,55.55,33.79,1.73,53.54,Very Poor
+2026-02-14,Chhattisgarh,Bilaspur,Sipat Thermal,120.08,165.17,56.64,35.31,0.46,11.58,Very Poor
+2026-02-14,Chhattisgarh,Bilaspur,Tifra,83.35,151.99,59.36,10.26,1.23,32.85,Moderate
+2026-02-14,Chhattisgarh,Bilaspur,Takhatpur,175.34,245.86,51.92,21.4,0.98,26.4,Very Poor
+2026-02-14,Chhattisgarh,Durg,Bhilai Steel Plant,33.74,105.62,50.65,39.99,1.8,43.33,Satisfactory
+2026-02-14,Chhattisgarh,Durg,Durg City,144.19,220.88,52.48,13.66,1.03,17.75,Very Poor
+2026-02-14,Chhattisgarh,Durg,Charoda,172.88,229.25,21.43,28.51,1.27,31.49,Very Poor
+2026-02-14,Chhattisgarh,Durg,Kumhari,42.6,102.9,36.02,32.03,1.13,61.13,Satisfactory
+2026-02-14,Chhattisgarh,Korba,Korba Town,110.55,164.2,53.83,19.12,0.59,11.73,Poor
+2026-02-14,Chhattisgarh,Korba,NTPC Korba,142.05,199.26,45.2,12.45,0.59,10.87,Very Poor
+2026-02-14,Chhattisgarh,Korba,BALCO,79.34,134.74,29.61,20.31,1.67,30.9,Moderate
+2026-02-14,Chhattisgarh,Korba,Katghora,104.67,171.69,29.83,26.77,1.61,66.97,Poor
+2026-02-14,Chhattisgarh,Raigarh,Raigarh City,47.8,123.39,34.61,14.04,1.04,68.8,Satisfactory
+2026-02-14,Chhattisgarh,Raigarh,Tamnar Industrial,101.36,141.08,41.67,13.41,0.51,17.73,Poor
+2026-02-14,Chhattisgarh,Raigarh,Kharsia,44.85,73.96,16.94,27.43,0.65,30.74,Satisfactory
+2026-02-14,Chhattisgarh,Raigarh,Dharamjaigarh,164.0,212.44,43.38,11.03,0.67,12.45,Very Poor
+2026-02-15,Chhattisgarh,Raipur,Raipur Central,51.18,87.9,18.85,8.1,0.57,37.65,Satisfactory
+2026-02-15,Chhattisgarh,Raipur,Bhanpuri Industrial,56.98,98.84,35.17,29.16,0.46,57.96,Satisfactory
+2026-02-15,Chhattisgarh,Raipur,Naya Raipur,122.32,147.23,53.68,37.23,0.49,26.61,Very Poor
+2026-02-15,Chhattisgarh,Raipur,Birgaon,149.96,214.86,19.23,12.33,0.92,39.07,Very Poor
+2026-02-15,Chhattisgarh,Bilaspur,Bilaspur City,120.83,162.96,33.13,31.16,0.45,25.15,Very Poor
+2026-02-15,Chhattisgarh,Bilaspur,Sipat Thermal,135.57,209.28,35.58,23.62,0.55,36.84,Very Poor
+2026-02-15,Chhattisgarh,Bilaspur,Tifra,107.56,142.1,23.46,18.2,0.43,29.32,Poor
+2026-02-15,Chhattisgarh,Bilaspur,Takhatpur,57.77,97.42,15.99,36.17,1.23,50.75,Satisfactory
+2026-02-15,Chhattisgarh,Durg,Bhilai Steel Plant,147.32,197.23,14.35,23.8,1.22,54.73,Very Poor
+2026-02-15,Chhattisgarh,Durg,Durg City,91.91,119.56,24.19,17.71,1.3,44.25,Poor
+2026-02-15,Chhattisgarh,Durg,Charoda,80.19,159.39,40.29,13.3,0.54,19.17,Moderate
+2026-02-15,Chhattisgarh,Durg,Kumhari,63.12,92.76,19.33,14.98,0.64,63.81,Moderate
+2026-02-15,Chhattisgarh,Korba,Korba Town,37.44,88.91,30.52,39.38,0.56,33.87,Satisfactory
+2026-02-15,Chhattisgarh,Korba,NTPC Korba,175.27,247.2,50.85,14.03,0.64,50.12,Very Poor
+2026-02-15,Chhattisgarh,Korba,BALCO,169.05,222.46,38.58,14.8,1.48,21.22,Very Poor
+2026-02-15,Chhattisgarh,Korba,Katghora,75.17,120.7,35.38,13.48,0.56,46.64,Moderate
+2026-02-15,Chhattisgarh,Raigarh,Raigarh City,69.74,124.61,17.72,21.84,1.15,13.11,Moderate
+2026-02-15,Chhattisgarh,Raigarh,Tamnar Industrial,77.17,105.24,13.17,39.65,0.85,58.59,Moderate
+2026-02-15,Chhattisgarh,Raigarh,Kharsia,64.47,125.36,48.01,25.85,1.06,34.71,Moderate
+2026-02-15,Chhattisgarh,Raigarh,Dharamjaigarh,79.07,154.85,51.53,38.78,0.57,53.85,Moderate
+2026-02-16,Chhattisgarh,Raipur,Raipur Central,170.44,201.32,13.32,30.94,1.2,60.51,Very Poor
+2026-02-16,Chhattisgarh,Raipur,Bhanpuri Industrial,46.66,114.38,20.08,10.73,0.63,58.87,Satisfactory
+2026-02-16,Chhattisgarh,Raipur,Naya Raipur,128.11,179.49,27.94,35.7,0.95,59.0,Very Poor
+2026-02-16,Chhattisgarh,Raipur,Birgaon,93.07,135.68,33.13,15.55,1.45,40.16,Poor
+2026-02-16,Chhattisgarh,Bilaspur,Bilaspur City,60.99,134.97,29.19,24.02,1.67,47.45,Moderate
+2026-02-16,Chhattisgarh,Bilaspur,Sipat Thermal,43.12,119.51,41.39,16.72,0.59,57.64,Satisfactory
+2026-02-16,Chhattisgarh,Bilaspur,Tifra,121.11,173.12,54.69,32.6,0.61,28.7,Very Poor
+2026-02-16,Chhattisgarh,Bilaspur,Takhatpur,63.52,128.15,11.68,24.95,1.47,62.61,Moderate
+2026-02-16,Chhattisgarh,Durg,Bhilai Steel Plant,78.02,147.3,15.53,34.63,0.58,33.84,Moderate
+2026-02-16,Chhattisgarh,Durg,Durg City,148.58,177.58,21.46,30.28,1.41,48.47,Very Poor
+2026-02-16,Chhattisgarh,Durg,Charoda,132.56,185.13,22.59,17.1,0.65,64.51,Very Poor
+2026-02-16,Chhattisgarh,Durg,Kumhari,115.43,159.48,33.1,38.15,0.61,45.17,Poor
+2026-02-16,Chhattisgarh,Korba,Korba Town,103.41,160.1,10.91,35.52,1.7,43.91,Poor
+2026-02-16,Chhattisgarh,Korba,NTPC Korba,132.98,208.33,45.36,10.34,1.21,46.4,Very Poor
+2026-02-16,Chhattisgarh,Korba,BALCO,90.74,154.93,56.72,37.39,1.03,16.79,Poor
+2026-02-16,Chhattisgarh,Korba,Katghora,177.65,247.98,16.23,37.23,1.62,41.13,Very Poor
+2026-02-16,Chhattisgarh,Raigarh,Raigarh City,116.65,160.59,12.74,16.73,1.52,10.28,Poor
+2026-02-16,Chhattisgarh,Raigarh,Tamnar Industrial,76.69,120.58,36.87,37.19,0.88,30.82,Moderate
+2026-02-16,Chhattisgarh,Raigarh,Kharsia,139.31,186.45,21.23,20.84,0.6,20.58,Very Poor
+2026-02-16,Chhattisgarh,Raigarh,Dharamjaigarh,102.25,147.38,55.74,17.68,1.21,47.94,Poor
+2026-02-17,Chhattisgarh,Raipur,Raipur Central,27.03,86.84,18.9,38.64,0.61,34.88,Good
+2026-02-17,Chhattisgarh,Raipur,Bhanpuri Industrial,38.23,118.04,35.11,25.84,0.49,55.0,Satisfactory
+2026-02-17,Chhattisgarh,Raipur,Naya Raipur,57.54,131.42,20.26,11.67,0.45,38.32,Satisfactory
+2026-02-17,Chhattisgarh,Raipur,Birgaon,112.55,136.49,48.78,20.87,1.13,36.45,Poor
+2026-02-17,Chhattisgarh,Bilaspur,Bilaspur City,87.12,140.7,17.76,11.37,1.61,66.77,Moderate
+2026-02-17,Chhattisgarh,Bilaspur,Sipat Thermal,82.86,119.11,42.2,19.31,0.44,19.37,Moderate
+2026-02-17,Chhattisgarh,Bilaspur,Tifra,135.98,195.51,11.35,12.77,0.72,50.31,Very Poor
+2026-02-17,Chhattisgarh,Bilaspur,Takhatpur,28.06,54.3,50.0,11.25,1.31,24.29,Good
+2026-02-17,Chhattisgarh,Durg,Bhilai Steel Plant,40.41,75.0,46.11,34.95,1.56,33.83,Satisfactory
+2026-02-17,Chhattisgarh,Durg,Durg City,128.55,160.85,24.66,36.37,0.42,15.13,Very Poor
+2026-02-17,Chhattisgarh,Durg,Charoda,57.22,78.81,19.07,25.41,0.99,63.56,Satisfactory
+2026-02-17,Chhattisgarh,Durg,Kumhari,151.7,192.21,22.97,18.29,1.23,26.08,Very Poor
+2026-02-17,Chhattisgarh,Korba,Korba Town,121.74,166.31,37.6,20.26,0.81,66.91,Very Poor
+2026-02-17,Chhattisgarh,Korba,NTPC Korba,143.36,171.77,53.42,22.06,1.65,57.99,Very Poor
+2026-02-17,Chhattisgarh,Korba,BALCO,90.91,112.26,23.43,23.96,1.29,25.47,Poor
+2026-02-17,Chhattisgarh,Korba,Katghora,46.6,116.7,59.22,23.4,0.64,26.34,Satisfactory
+2026-02-17,Chhattisgarh,Raigarh,Raigarh City,27.85,102.71,15.89,25.18,0.78,43.25,Good
+2026-02-17,Chhattisgarh,Raigarh,Tamnar Industrial,125.97,195.75,20.32,5.38,0.59,64.0,Very Poor
+2026-02-17,Chhattisgarh,Raigarh,Kharsia,160.45,216.3,40.03,28.28,0.65,64.86,Very Poor
+2026-02-17,Chhattisgarh,Raigarh,Dharamjaigarh,89.91,132.9,35.95,6.64,0.63,54.28,Moderate
+2026-02-18,Chhattisgarh,Raipur,Raipur Central,37.83,94.02,22.27,18.63,0.8,31.34,Satisfactory
+2026-02-18,Chhattisgarh,Raipur,Bhanpuri Industrial,136.45,174.28,38.32,21.66,1.33,66.21,Very Poor
+2026-02-18,Chhattisgarh,Raipur,Naya Raipur,138.55,171.45,11.56,14.18,1.23,13.09,Very Poor
+2026-02-18,Chhattisgarh,Raipur,Birgaon,101.94,157.75,26.71,31.98,0.55,14.51,Poor
+2026-02-18,Chhattisgarh,Bilaspur,Bilaspur City,137.87,187.6,44.42,20.22,0.74,59.15,Very Poor
+2026-02-18,Chhattisgarh,Bilaspur,Sipat Thermal,148.91,210.59,23.61,25.66,0.91,15.49,Very Poor
+2026-02-18,Chhattisgarh,Bilaspur,Tifra,167.18,195.39,57.51,20.61,0.66,42.51,Very Poor
+2026-02-18,Chhattisgarh,Bilaspur,Takhatpur,160.31,224.24,50.33,28.06,1.37,60.95,Very Poor
+2026-02-18,Chhattisgarh,Durg,Bhilai Steel Plant,63.7,113.06,21.06,39.57,1.72,12.37,Moderate
+2026-02-18,Chhattisgarh,Durg,Durg City,134.36,209.88,19.03,24.88,1.68,12.04,Very Poor
+2026-02-18,Chhattisgarh,Durg,Charoda,133.1,170.94,56.22,38.99,1.72,38.45,Very Poor
+2026-02-18,Chhattisgarh,Durg,Kumhari,158.62,229.29,25.96,34.01,0.45,45.78,Very Poor
+2026-02-18,Chhattisgarh,Korba,Korba Town,60.65,87.89,13.85,29.37,0.88,53.49,Moderate
+2026-02-18,Chhattisgarh,Korba,NTPC Korba,35.13,74.05,36.97,32.68,0.85,47.55,Satisfactory
+2026-02-18,Chhattisgarh,Korba,BALCO,162.33,219.28,21.65,5.85,1.62,11.28,Very Poor
+2026-02-18,Chhattisgarh,Korba,Katghora,160.58,212.31,56.95,32.96,1.8,31.04,Very Poor
+2026-02-18,Chhattisgarh,Raigarh,Raigarh City,143.91,188.03,33.99,26.96,1.62,69.05,Very Poor
+2026-02-18,Chhattisgarh,Raigarh,Tamnar Industrial,144.08,189.15,31.07,30.82,0.73,16.63,Very Poor
+2026-02-18,Chhattisgarh,Raigarh,Kharsia,79.97,117.2,24.82,13.18,0.46,11.07,Moderate
+2026-02-18,Chhattisgarh,Raigarh,Dharamjaigarh,178.1,223.76,29.22,28.79,0.71,67.0,Very Poor
+2026-02-19,Chhattisgarh,Raipur,Raipur Central,146.88,172.25,30.88,35.77,1.72,38.04,Very Poor
+2026-02-19,Chhattisgarh,Raipur,Bhanpuri Industrial,120.08,150.1,59.56,13.11,1.72,48.98,Very Poor
+2026-02-19,Chhattisgarh,Raipur,Naya Raipur,119.2,169.96,21.53,11.18,0.71,21.19,Poor
+2026-02-19,Chhattisgarh,Raipur,Birgaon,145.84,186.84,12.89,38.92,1.64,65.67,Very Poor
+2026-02-19,Chhattisgarh,Bilaspur,Bilaspur City,179.21,209.64,29.81,31.54,1.37,19.23,Very Poor
+2026-02-19,Chhattisgarh,Bilaspur,Sipat Thermal,151.45,184.92,21.19,23.79,1.23,44.81,Very Poor
+2026-02-19,Chhattisgarh,Bilaspur,Tifra,39.18,111.83,23.28,9.53,1.64,67.34,Satisfactory
+2026-02-19,Chhattisgarh,Bilaspur,Takhatpur,158.63,227.2,42.76,24.28,0.52,34.51,Very Poor
+2026-02-19,Chhattisgarh,Durg,Bhilai Steel Plant,82.77,118.35,46.17,22.36,0.51,23.21,Moderate
+2026-02-19,Chhattisgarh,Durg,Durg City,130.91,155.47,52.56,22.33,1.07,45.54,Very Poor
+2026-02-19,Chhattisgarh,Durg,Charoda,152.83,193.69,43.9,24.8,0.77,62.72,Very Poor
+2026-02-19,Chhattisgarh,Durg,Kumhari,148.6,208.11,52.53,35.36,1.39,60.22,Very Poor
+2026-02-19,Chhattisgarh,Korba,Korba Town,133.11,193.92,40.93,31.35,0.62,62.85,Very Poor
+2026-02-19,Chhattisgarh,Korba,NTPC Korba,160.14,181.89,51.29,9.51,0.87,54.61,Very Poor
+2026-02-19,Chhattisgarh,Korba,BALCO,49.92,119.0,51.61,22.76,0.41,27.22,Satisfactory
+2026-02-19,Chhattisgarh,Korba,Katghora,120.62,199.49,41.59,14.09,1.29,42.4,Very Poor
+2026-02-19,Chhattisgarh,Raigarh,Raigarh City,145.88,172.29,48.05,23.94,1.75,30.51,Very Poor
+2026-02-19,Chhattisgarh,Raigarh,Tamnar Industrial,123.06,198.98,15.13,37.8,1.36,14.07,Very Poor
+2026-02-19,Chhattisgarh,Raigarh,Kharsia,71.65,134.14,13.37,25.38,0.88,47.25,Moderate
+2026-02-19,Chhattisgarh,Raigarh,Dharamjaigarh,32.09,104.38,58.67,38.91,1.45,17.81,Satisfactory
+2026-02-20,Chhattisgarh,Raipur,Raipur Central,142.53,164.01,11.11,16.33,1.08,56.22,Very Poor
+2026-02-20,Chhattisgarh,Raipur,Bhanpuri Industrial,130.91,177.66,23.68,39.9,1.0,37.08,Very Poor
+2026-02-20,Chhattisgarh,Raipur,Naya Raipur,50.36,118.05,44.68,12.73,0.52,50.83,Satisfactory
+2026-02-20,Chhattisgarh,Raipur,Birgaon,126.45,162.84,57.54,10.29,1.01,66.62,Very Poor
+2026-02-20,Chhattisgarh,Bilaspur,Bilaspur City,90.06,148.37,29.88,14.6,1.78,34.56,Poor
+2026-02-20,Chhattisgarh,Bilaspur,Sipat Thermal,163.59,197.38,20.66,6.09,1.31,32.11,Very Poor
+2026-02-20,Chhattisgarh,Bilaspur,Tifra,158.98,207.37,58.41,11.49,1.62,56.6,Very Poor
+2026-02-20,Chhattisgarh,Bilaspur,Takhatpur,144.49,215.18,48.05,26.92,0.58,11.95,Very Poor
+2026-02-20,Chhattisgarh,Durg,Bhilai Steel Plant,167.73,224.73,49.83,21.85,0.56,17.51,Very Poor
+2026-02-20,Chhattisgarh,Durg,Durg City,131.26,177.08,20.03,22.21,0.49,44.92,Very Poor
+2026-02-20,Chhattisgarh,Durg,Charoda,66.69,134.55,25.52,20.93,0.42,14.35,Moderate
+2026-02-20,Chhattisgarh,Durg,Kumhari,85.84,134.63,40.0,15.21,1.37,61.61,Moderate
+2026-02-20,Chhattisgarh,Korba,Korba Town,145.88,168.25,34.03,8.67,0.74,69.2,Very Poor
+2026-02-20,Chhattisgarh,Korba,NTPC Korba,47.09,97.02,40.91,29.59,1.18,10.59,Satisfactory
+2026-02-20,Chhattisgarh,Korba,BALCO,75.6,126.66,14.39,17.27,0.45,14.71,Moderate
+2026-02-20,Chhattisgarh,Korba,Katghora,86.52,114.49,38.38,29.13,1.52,22.01,Moderate
+2026-02-20,Chhattisgarh,Raigarh,Raigarh City,50.96,77.23,41.82,29.73,0.44,66.17,Satisfactory
+2026-02-20,Chhattisgarh,Raigarh,Tamnar Industrial,33.06,85.53,45.45,35.48,1.4,58.1,Satisfactory
+2026-02-20,Chhattisgarh,Raigarh,Kharsia,77.61,146.5,14.01,36.32,1.17,59.04,Moderate
+2026-02-20,Chhattisgarh,Raigarh,Dharamjaigarh,95.11,153.72,36.32,30.61,0.51,13.62,Poor
+2026-02-21,Chhattisgarh,Raipur,Raipur Central,63.3,92.87,53.59,12.67,1.77,30.21,Moderate
+2026-02-21,Chhattisgarh,Raipur,Bhanpuri Industrial,53.23,120.61,42.94,22.44,1.18,53.15,Satisfactory
+2026-02-21,Chhattisgarh,Raipur,Naya Raipur,60.41,140.19,58.74,27.76,0.68,50.81,Moderate
+2026-02-21,Chhattisgarh,Raipur,Birgaon,36.19,58.03,22.88,21.19,1.62,53.63,Satisfactory
+2026-02-21,Chhattisgarh,Bilaspur,Bilaspur City,140.12,185.65,27.3,17.99,1.78,12.41,Very Poor
+2026-02-21,Chhattisgarh,Bilaspur,Sipat Thermal,159.39,214.11,31.93,30.38,1.08,62.41,Very Poor
+2026-02-21,Chhattisgarh,Bilaspur,Tifra,164.61,209.91,23.84,25.73,1.68,22.64,Very Poor
+2026-02-21,Chhattisgarh,Bilaspur,Takhatpur,121.56,179.45,46.66,9.6,1.4,64.54,Very Poor
+2026-02-21,Chhattisgarh,Durg,Bhilai Steel Plant,52.85,87.1,58.57,11.33,1.6,39.54,Satisfactory
+2026-02-21,Chhattisgarh,Durg,Durg City,63.32,135.57,32.27,23.02,0.9,45.58,Moderate
+2026-02-21,Chhattisgarh,Durg,Charoda,50.35,93.81,58.47,14.03,1.32,29.51,Satisfactory
+2026-02-21,Chhattisgarh,Durg,Kumhari,144.89,172.74,58.49,20.88,0.73,14.41,Very Poor
+2026-02-21,Chhattisgarh,Korba,Korba Town,51.31,102.5,26.85,34.01,1.0,24.92,Satisfactory
+2026-02-21,Chhattisgarh,Korba,NTPC Korba,120.66,183.06,18.35,10.87,0.45,54.18,Very Poor
+2026-02-21,Chhattisgarh,Korba,BALCO,127.89,176.37,52.21,33.2,1.22,62.1,Very Poor
+2026-02-21,Chhattisgarh,Korba,Katghora,56.91,83.62,23.49,7.0,1.14,66.2,Satisfactory
+2026-02-21,Chhattisgarh,Raigarh,Raigarh City,31.1,58.42,32.61,37.69,0.84,40.43,Satisfactory
+2026-02-21,Chhattisgarh,Raigarh,Tamnar Industrial,31.44,60.34,59.33,38.78,0.41,67.11,Satisfactory
+2026-02-21,Chhattisgarh,Raigarh,Kharsia,124.06,196.14,32.74,23.05,1.08,50.01,Very Poor
+2026-02-21,Chhattisgarh,Raigarh,Dharamjaigarh,46.65,68.44,25.4,29.66,0.68,50.41,Satisfactory
+2026-02-22,Chhattisgarh,Raipur,Raipur Central,175.34,200.97,43.63,20.53,1.62,20.63,Very Poor
+2026-02-22,Chhattisgarh,Raipur,Bhanpuri Industrial,132.36,202.64,57.23,28.91,1.1,47.07,Very Poor
+2026-02-22,Chhattisgarh,Raipur,Naya Raipur,159.68,213.92,11.52,37.58,1.37,50.59,Very Poor
+2026-02-22,Chhattisgarh,Raipur,Birgaon,58.43,117.96,29.69,27.79,0.55,49.47,Satisfactory
+2026-02-22,Chhattisgarh,Bilaspur,Bilaspur City,179.91,202.8,58.86,19.24,1.62,56.94,Very Poor
+2026-02-22,Chhattisgarh,Bilaspur,Sipat Thermal,112.89,177.19,53.93,19.14,0.86,50.06,Poor
+2026-02-22,Chhattisgarh,Bilaspur,Tifra,150.22,215.95,49.89,20.25,1.54,17.21,Very Poor
+2026-02-22,Chhattisgarh,Bilaspur,Takhatpur,109.4,129.74,26.23,17.83,0.95,51.73,Poor
+2026-02-22,Chhattisgarh,Durg,Bhilai Steel Plant,85.23,132.15,21.88,18.06,0.72,14.39,Moderate
+2026-02-22,Chhattisgarh,Durg,Durg City,118.53,178.63,40.97,21.22,0.93,61.8,Poor
+2026-02-22,Chhattisgarh,Durg,Charoda,105.46,154.21,11.28,16.94,0.93,33.93,Poor
+2026-02-22,Chhattisgarh,Durg,Kumhari,114.93,166.94,40.4,31.77,1.54,53.09,Poor
+2026-02-22,Chhattisgarh,Korba,Korba Town,173.11,194.2,19.79,5.26,1.31,63.88,Very Poor
+2026-02-22,Chhattisgarh,Korba,NTPC Korba,62.74,138.36,13.01,37.71,0.89,16.09,Moderate
+2026-02-22,Chhattisgarh,Korba,BALCO,100.31,135.72,24.24,15.76,1.52,42.35,Poor
+2026-02-22,Chhattisgarh,Korba,Katghora,73.25,129.87,45.81,14.54,0.98,17.31,Moderate
+2026-02-22,Chhattisgarh,Raigarh,Raigarh City,53.08,113.95,19.07,23.38,1.39,16.41,Satisfactory
+2026-02-22,Chhattisgarh,Raigarh,Tamnar Industrial,112.93,148.33,58.15,21.92,1.53,43.01,Poor
+2026-02-22,Chhattisgarh,Raigarh,Kharsia,31.73,89.72,57.57,26.06,1.55,63.05,Satisfactory
+2026-02-22,Chhattisgarh,Raigarh,Dharamjaigarh,60.35,93.08,40.55,19.39,1.58,64.0,Moderate
+2026-02-23,Chhattisgarh,Raipur,Raipur Central,79.78,113.99,49.03,14.62,1.55,35.42,Moderate
+2026-02-23,Chhattisgarh,Raipur,Bhanpuri Industrial,128.47,154.2,41.19,20.81,1.22,20.08,Very Poor
+2026-02-23,Chhattisgarh,Raipur,Naya Raipur,139.22,210.98,20.84,8.35,0.43,48.52,Very Poor
+2026-02-23,Chhattisgarh,Raipur,Birgaon,119.1,171.9,21.6,18.68,1.23,39.81,Poor
+2026-02-23,Chhattisgarh,Bilaspur,Bilaspur City,178.11,206.29,44.76,19.15,1.0,53.06,Very Poor
+2026-02-23,Chhattisgarh,Bilaspur,Sipat Thermal,132.33,211.8,16.42,8.64,1.41,44.7,Very Poor
+2026-02-23,Chhattisgarh,Bilaspur,Tifra,67.49,92.26,14.28,36.3,0.67,29.4,Moderate
+2026-02-23,Chhattisgarh,Bilaspur,Takhatpur,60.13,101.43,13.47,23.17,0.49,58.02,Moderate
+2026-02-23,Chhattisgarh,Durg,Bhilai Steel Plant,61.23,113.63,54.0,27.78,1.15,29.46,Moderate
+2026-02-23,Chhattisgarh,Durg,Durg City,76.62,136.78,59.71,28.16,1.18,53.84,Moderate
+2026-02-23,Chhattisgarh,Durg,Charoda,97.11,120.72,38.11,38.52,0.65,51.4,Poor
+2026-02-23,Chhattisgarh,Durg,Kumhari,56.14,108.29,14.83,20.76,1.46,30.85,Satisfactory
+2026-02-23,Chhattisgarh,Korba,Korba Town,128.06,195.79,56.36,13.21,0.96,19.14,Very Poor
+2026-02-23,Chhattisgarh,Korba,NTPC Korba,178.83,254.46,37.0,34.47,1.13,47.42,Very Poor
+2026-02-23,Chhattisgarh,Korba,BALCO,38.81,104.13,16.39,33.91,1.49,52.52,Satisfactory
+2026-02-23,Chhattisgarh,Korba,Katghora,30.6,68.79,23.16,17.6,0.52,66.22,Satisfactory
+2026-02-23,Chhattisgarh,Raigarh,Raigarh City,110.84,149.17,29.85,20.65,1.24,40.94,Poor
+2026-02-23,Chhattisgarh,Raigarh,Tamnar Industrial,167.51,217.32,59.61,34.8,0.69,65.84,Very Poor
+2026-02-23,Chhattisgarh,Raigarh,Kharsia,43.04,112.08,29.03,35.73,1.62,58.36,Satisfactory
+2026-02-23,Chhattisgarh,Raigarh,Dharamjaigarh,147.45,185.74,14.05,19.1,0.64,51.7,Very Poor
+2026-02-24,Chhattisgarh,Raipur,Raipur Central,78.65,157.18,42.05,33.79,0.59,61.72,Moderate
+2026-02-24,Chhattisgarh,Raipur,Bhanpuri Industrial,168.03,217.25,40.31,31.77,0.64,40.15,Very Poor
+2026-02-24,Chhattisgarh,Raipur,Naya Raipur,86.79,115.58,28.38,7.39,0.44,18.11,Moderate
+2026-02-24,Chhattisgarh,Raipur,Birgaon,174.28,227.25,58.29,20.14,0.84,40.37,Very Poor
+2026-02-24,Chhattisgarh,Bilaspur,Bilaspur City,93.12,119.46,42.04,12.56,1.27,49.01,Poor
+2026-02-24,Chhattisgarh,Bilaspur,Sipat Thermal,48.56,72.24,49.04,21.09,0.48,69.69,Satisfactory
+2026-02-24,Chhattisgarh,Bilaspur,Tifra,33.96,95.66,59.18,13.37,0.6,17.28,Satisfactory
+2026-02-24,Chhattisgarh,Bilaspur,Takhatpur,72.01,98.07,44.61,7.18,1.11,69.8,Moderate
+2026-02-24,Chhattisgarh,Durg,Bhilai Steel Plant,151.17,208.08,25.31,26.84,1.14,35.57,Very Poor
+2026-02-24,Chhattisgarh,Durg,Durg City,45.26,118.46,32.49,11.81,0.91,34.85,Satisfactory
+2026-02-24,Chhattisgarh,Durg,Charoda,153.27,217.29,48.47,5.39,0.98,38.88,Very Poor
+2026-02-24,Chhattisgarh,Durg,Kumhari,27.97,63.56,48.01,9.8,1.15,22.91,Good
+2026-02-24,Chhattisgarh,Korba,Korba Town,26.88,61.35,58.79,33.05,1.74,39.27,Good
+2026-02-24,Chhattisgarh,Korba,NTPC Korba,42.01,94.89,32.72,34.55,0.54,39.29,Satisfactory
+2026-02-24,Chhattisgarh,Korba,BALCO,48.26,87.74,46.87,21.66,0.93,33.67,Satisfactory
+2026-02-24,Chhattisgarh,Korba,Katghora,96.21,163.32,54.6,38.44,1.5,28.92,Poor
+2026-02-24,Chhattisgarh,Raigarh,Raigarh City,131.66,177.92,22.73,34.43,0.45,64.11,Very Poor
+2026-02-24,Chhattisgarh,Raigarh,Tamnar Industrial,96.53,154.76,42.97,36.33,1.29,46.84,Poor
+2026-02-24,Chhattisgarh,Raigarh,Kharsia,35.33,86.44,17.51,30.81,1.12,50.81,Satisfactory
+2026-02-24,Chhattisgarh,Raigarh,Dharamjaigarh,31.46,56.55,45.82,7.52,0.5,10.73,Satisfactory
+2026-02-25,Chhattisgarh,Raipur,Raipur Central,173.26,237.51,27.66,15.38,0.89,56.48,Very Poor
+2026-02-25,Chhattisgarh,Raipur,Bhanpuri Industrial,127.51,158.62,18.71,8.44,1.32,55.86,Very Poor
+2026-02-25,Chhattisgarh,Raipur,Naya Raipur,66.08,87.34,14.11,38.88,0.81,56.15,Moderate
+2026-02-25,Chhattisgarh,Raipur,Birgaon,121.82,164.74,20.28,9.25,1.26,56.48,Very Poor
+2026-02-25,Chhattisgarh,Bilaspur,Bilaspur City,124.81,176.62,12.1,38.9,1.52,27.57,Very Poor
+2026-02-25,Chhattisgarh,Bilaspur,Sipat Thermal,176.9,233.01,39.12,31.18,1.54,49.39,Very Poor
+2026-02-25,Chhattisgarh,Bilaspur,Tifra,44.85,85.15,56.4,12.86,0.92,35.92,Satisfactory
+2026-02-25,Chhattisgarh,Bilaspur,Takhatpur,93.11,149.88,57.15,13.42,0.57,21.85,Poor
+2026-02-25,Chhattisgarh,Durg,Bhilai Steel Plant,162.47,221.22,24.3,33.56,1.61,60.79,Very Poor
+2026-02-25,Chhattisgarh,Durg,Durg City,167.43,202.57,47.75,21.12,1.58,53.71,Very Poor
+2026-02-25,Chhattisgarh,Durg,Charoda,145.35,204.72,18.87,24.08,1.78,66.24,Very Poor
+2026-02-25,Chhattisgarh,Durg,Kumhari,31.69,61.58,16.59,30.41,1.54,22.81,Satisfactory
+2026-02-25,Chhattisgarh,Korba,Korba Town,103.41,173.85,46.64,23.98,1.23,40.5,Poor
+2026-02-25,Chhattisgarh,Korba,NTPC Korba,71.12,125.02,44.44,35.57,1.29,55.67,Moderate
+2026-02-25,Chhattisgarh,Korba,BALCO,49.81,97.5,10.47,13.63,1.42,69.51,Satisfactory
+2026-02-25,Chhattisgarh,Korba,Katghora,40.37,84.46,50.0,12.14,1.18,53.98,Satisfactory
+2026-02-25,Chhattisgarh,Raigarh,Raigarh City,120.48,151.76,27.77,32.43,1.18,10.31,Very Poor
+2026-02-25,Chhattisgarh,Raigarh,Tamnar Industrial,142.95,165.07,47.29,12.09,1.74,32.08,Very Poor
+2026-02-25,Chhattisgarh,Raigarh,Kharsia,75.67,104.61,25.28,35.68,1.79,32.1,Moderate
+2026-02-25,Chhattisgarh,Raigarh,Dharamjaigarh,94.53,157.86,54.31,25.76,0.95,34.76,Poor
+2026-02-26,Chhattisgarh,Raipur,Raipur Central,132.82,153.01,40.98,17.44,1.51,15.58,Very Poor
+2026-02-26,Chhattisgarh,Raipur,Bhanpuri Industrial,116.17,165.03,42.12,7.27,1.21,43.69,Poor
+2026-02-26,Chhattisgarh,Raipur,Naya Raipur,111.9,168.11,43.82,33.17,0.78,59.5,Poor
+2026-02-26,Chhattisgarh,Raipur,Birgaon,102.23,126.85,12.93,16.7,1.5,52.46,Poor
+2026-02-26,Chhattisgarh,Bilaspur,Bilaspur City,147.24,198.27,32.01,10.16,0.86,36.04,Very Poor
+2026-02-26,Chhattisgarh,Bilaspur,Sipat Thermal,38.73,71.97,39.91,30.75,1.8,65.99,Satisfactory
+2026-02-26,Chhattisgarh,Bilaspur,Tifra,124.6,169.87,41.81,32.5,0.57,34.59,Very Poor
+2026-02-26,Chhattisgarh,Bilaspur,Takhatpur,155.17,198.2,38.59,25.57,0.66,31.73,Very Poor
+2026-02-26,Chhattisgarh,Durg,Bhilai Steel Plant,76.85,98.42,11.21,34.11,0.78,41.08,Moderate
+2026-02-26,Chhattisgarh,Durg,Durg City,71.3,147.74,22.96,20.04,1.62,60.52,Moderate
+2026-02-26,Chhattisgarh,Durg,Charoda,53.85,122.0,32.91,21.9,0.59,14.84,Satisfactory
+2026-02-26,Chhattisgarh,Durg,Kumhari,137.83,187.62,31.84,30.53,1.47,19.53,Very Poor
+2026-02-26,Chhattisgarh,Korba,Korba Town,119.58,147.71,47.57,27.99,1.74,14.14,Poor
+2026-02-26,Chhattisgarh,Korba,NTPC Korba,33.84,70.77,23.09,13.64,1.67,24.97,Satisfactory
+2026-02-26,Chhattisgarh,Korba,BALCO,67.15,132.72,32.49,32.18,0.49,39.25,Moderate
+2026-02-26,Chhattisgarh,Korba,Katghora,30.21,53.97,55.32,9.87,1.15,34.67,Satisfactory
+2026-02-26,Chhattisgarh,Raigarh,Raigarh City,78.84,152.83,11.09,28.23,1.75,43.61,Moderate
+2026-02-26,Chhattisgarh,Raigarh,Tamnar Industrial,170.21,193.34,30.94,14.11,1.42,68.88,Very Poor
+2026-02-26,Chhattisgarh,Raigarh,Kharsia,64.76,124.01,19.9,24.79,1.05,68.32,Moderate
+2026-02-26,Chhattisgarh,Raigarh,Dharamjaigarh,119.32,160.29,15.7,10.29,0.72,25.06,Poor
+2026-02-27,Chhattisgarh,Raipur,Raipur Central,156.85,210.52,36.17,9.02,1.6,53.37,Very Poor
+2026-02-27,Chhattisgarh,Raipur,Bhanpuri Industrial,35.49,97.96,37.18,7.86,1.04,39.08,Satisfactory
+2026-02-27,Chhattisgarh,Raipur,Naya Raipur,50.7,127.44,52.5,28.42,1.05,34.71,Satisfactory
+2026-02-27,Chhattisgarh,Raipur,Birgaon,125.9,178.63,13.11,22.94,1.53,37.55,Very Poor
+2026-02-27,Chhattisgarh,Bilaspur,Bilaspur City,33.05,100.23,20.07,14.05,0.63,29.81,Satisfactory
+2026-02-27,Chhattisgarh,Bilaspur,Sipat Thermal,142.3,193.46,20.24,35.72,1.63,62.23,Very Poor
+2026-02-27,Chhattisgarh,Bilaspur,Tifra,62.01,109.09,59.25,32.02,0.44,13.91,Moderate
+2026-02-27,Chhattisgarh,Bilaspur,Takhatpur,96.91,171.46,36.94,22.42,0.55,49.41,Poor
+2026-02-27,Chhattisgarh,Durg,Bhilai Steel Plant,152.43,195.25,48.78,38.76,0.69,41.4,Very Poor
+2026-02-27,Chhattisgarh,Durg,Durg City,69.51,137.08,38.88,27.21,1.52,33.76,Moderate
+2026-02-27,Chhattisgarh,Durg,Charoda,166.84,218.82,17.9,29.36,1.51,29.01,Very Poor
+2026-02-27,Chhattisgarh,Durg,Kumhari,157.86,232.23,23.85,39.42,0.6,22.12,Very Poor
+2026-02-27,Chhattisgarh,Korba,Korba Town,53.55,127.19,42.71,10.32,1.02,46.92,Satisfactory
+2026-02-27,Chhattisgarh,Korba,NTPC Korba,37.94,110.88,50.18,22.68,1.75,35.07,Satisfactory
+2026-02-27,Chhattisgarh,Korba,BALCO,177.54,237.61,41.73,10.81,1.63,35.65,Very Poor
+2026-02-27,Chhattisgarh,Korba,Katghora,50.15,70.9,37.99,23.46,1.41,63.42,Satisfactory
+2026-02-27,Chhattisgarh,Raigarh,Raigarh City,37.31,101.2,19.37,35.04,1.55,42.45,Satisfactory
+2026-02-27,Chhattisgarh,Raigarh,Tamnar Industrial,135.09,173.95,33.56,33.76,1.04,31.47,Very Poor
+2026-02-27,Chhattisgarh,Raigarh,Kharsia,101.6,171.3,26.76,11.08,1.4,59.56,Poor
+2026-02-27,Chhattisgarh,Raigarh,Dharamjaigarh,40.6,74.99,17.1,17.18,1.03,54.93,Satisfactory
+2026-02-28,Chhattisgarh,Raipur,Raipur Central,125.93,183.18,27.62,34.45,1.06,68.75,Very Poor
+2026-02-28,Chhattisgarh,Raipur,Bhanpuri Industrial,123.29,150.87,43.81,16.38,1.36,14.18,Very Poor
+2026-02-28,Chhattisgarh,Raipur,Naya Raipur,52.11,123.45,21.36,34.3,0.79,48.57,Satisfactory
+2026-02-28,Chhattisgarh,Raipur,Birgaon,132.59,183.35,25.27,12.44,0.45,28.24,Very Poor
+2026-02-28,Chhattisgarh,Bilaspur,Bilaspur City,126.24,202.54,53.56,31.81,1.5,49.9,Very Poor
+2026-02-28,Chhattisgarh,Bilaspur,Sipat Thermal,65.34,139.78,43.54,24.62,0.56,36.82,Moderate
+2026-02-28,Chhattisgarh,Bilaspur,Tifra,96.36,168.23,37.33,18.31,1.77,16.64,Poor
+2026-02-28,Chhattisgarh,Bilaspur,Takhatpur,90.5,113.02,47.0,37.13,0.79,61.5,Poor
+2026-02-28,Chhattisgarh,Durg,Bhilai Steel Plant,70.29,144.94,47.7,33.17,0.43,67.77,Moderate
+2026-02-28,Chhattisgarh,Durg,Durg City,137.63,175.92,51.47,14.85,1.62,16.75,Very Poor
+2026-02-28,Chhattisgarh,Durg,Charoda,134.07,186.51,14.83,13.47,0.42,38.13,Very Poor
+2026-02-28,Chhattisgarh,Durg,Kumhari,71.7,127.6,24.86,15.5,1.44,12.89,Moderate
+2026-02-28,Chhattisgarh,Korba,Korba Town,164.95,236.08,43.39,25.76,1.65,21.12,Very Poor
+2026-02-28,Chhattisgarh,Korba,NTPC Korba,37.24,71.61,49.73,6.21,1.22,69.73,Satisfactory
+2026-02-28,Chhattisgarh,Korba,BALCO,157.63,208.92,13.18,34.1,1.24,16.9,Very Poor
+2026-02-28,Chhattisgarh,Korba,Katghora,39.55,114.13,43.46,34.03,1.63,44.31,Satisfactory
+2026-02-28,Chhattisgarh,Raigarh,Raigarh City,105.2,151.03,25.85,20.21,1.48,46.12,Poor
+2026-02-28,Chhattisgarh,Raigarh,Tamnar Industrial,163.34,209.94,40.35,27.1,1.23,52.16,Very Poor
+2026-02-28,Chhattisgarh,Raigarh,Kharsia,61.8,112.54,15.21,18.46,1.08,49.13,Moderate
+2026-02-28,Chhattisgarh,Raigarh,Dharamjaigarh,172.33,228.37,47.18,22.72,1.29,14.26,Very Poor
+2026-03-01,Chhattisgarh,Raipur,Raipur Central,64.43,106.14,33.62,6.6,0.6,26.61,Moderate
+2026-03-01,Chhattisgarh,Raipur,Bhanpuri Industrial,175.59,215.47,34.1,11.86,1.26,26.84,Very Poor
+2026-03-01,Chhattisgarh,Raipur,Naya Raipur,57.08,108.08,10.28,5.27,0.71,12.2,Satisfactory
+2026-03-01,Chhattisgarh,Raipur,Birgaon,41.74,82.08,50.13,25.02,1.12,27.61,Satisfactory
+2026-03-01,Chhattisgarh,Bilaspur,Bilaspur City,169.42,213.24,14.35,26.6,0.56,30.71,Very Poor
+2026-03-01,Chhattisgarh,Bilaspur,Sipat Thermal,103.65,176.1,34.68,29.58,1.79,17.89,Poor
+2026-03-01,Chhattisgarh,Bilaspur,Tifra,67.58,111.26,31.09,19.39,1.67,52.84,Moderate
+2026-03-01,Chhattisgarh,Bilaspur,Takhatpur,119.23,157.79,51.19,38.43,1.55,10.09,Poor
+2026-03-01,Chhattisgarh,Durg,Bhilai Steel Plant,123.64,146.71,22.88,7.08,1.25,51.2,Very Poor
+2026-03-01,Chhattisgarh,Durg,Durg City,42.75,85.78,32.81,17.92,0.57,35.14,Satisfactory
+2026-03-01,Chhattisgarh,Durg,Charoda,141.43,165.69,14.01,17.42,1.72,50.11,Very Poor
+2026-03-01,Chhattisgarh,Durg,Kumhari,130.19,171.91,39.68,5.35,1.29,64.8,Very Poor
+2026-03-01,Chhattisgarh,Korba,Korba Town,119.95,192.37,46.2,9.22,1.66,13.99,Poor
+2026-03-01,Chhattisgarh,Korba,NTPC Korba,107.76,136.29,10.59,19.77,0.81,39.16,Poor
+2026-03-01,Chhattisgarh,Korba,BALCO,114.47,137.09,16.15,24.55,0.88,53.75,Poor
+2026-03-01,Chhattisgarh,Korba,Katghora,126.11,196.84,44.62,20.05,1.34,26.52,Very Poor
+2026-03-01,Chhattisgarh,Raigarh,Raigarh City,72.48,139.82,32.32,32.94,1.55,61.45,Moderate
+2026-03-01,Chhattisgarh,Raigarh,Tamnar Industrial,167.08,212.94,25.94,25.38,0.92,46.06,Very Poor
+2026-03-01,Chhattisgarh,Raigarh,Kharsia,134.37,195.67,28.73,10.84,1.0,18.56,Very Poor
+2026-03-01,Chhattisgarh,Raigarh,Dharamjaigarh,162.97,203.72,17.72,5.89,1.3,48.21,Very Poor
+2026-03-02,Chhattisgarh,Raipur,Raipur Central,77.79,102.1,30.48,15.89,1.35,46.35,Moderate
+2026-03-02,Chhattisgarh,Raipur,Bhanpuri Industrial,81.51,114.59,59.4,20.89,1.36,18.43,Moderate
+2026-03-02,Chhattisgarh,Raipur,Naya Raipur,100.27,121.92,35.27,38.74,0.94,12.34,Poor
+2026-03-02,Chhattisgarh,Raipur,Birgaon,29.8,73.08,18.0,5.82,1.46,37.51,Good
+2026-03-02,Chhattisgarh,Bilaspur,Bilaspur City,69.83,143.84,15.81,38.46,0.84,63.3,Moderate
+2026-03-02,Chhattisgarh,Bilaspur,Sipat Thermal,118.46,188.06,59.2,15.09,1.75,33.37,Poor
+2026-03-02,Chhattisgarh,Bilaspur,Tifra,84.75,125.18,37.07,10.4,1.18,42.5,Moderate
+2026-03-02,Chhattisgarh,Bilaspur,Takhatpur,143.09,213.11,32.02,15.58,0.76,21.68,Very Poor
+2026-03-02,Chhattisgarh,Durg,Bhilai Steel Plant,33.94,74.48,23.51,38.82,1.18,30.84,Satisfactory
+2026-03-02,Chhattisgarh,Durg,Durg City,114.97,143.32,32.2,26.92,1.08,34.11,Poor
+2026-03-02,Chhattisgarh,Durg,Charoda,179.05,251.87,41.17,24.93,1.27,22.08,Very Poor
+2026-03-02,Chhattisgarh,Durg,Kumhari,86.25,108.61,33.78,24.01,0.72,67.84,Moderate
+2026-03-02,Chhattisgarh,Korba,Korba Town,165.97,229.29,36.67,35.45,0.58,57.43,Very Poor
+2026-03-02,Chhattisgarh,Korba,NTPC Korba,44.35,112.0,23.79,35.7,1.72,18.93,Satisfactory
+2026-03-02,Chhattisgarh,Korba,BALCO,96.71,175.57,34.17,35.22,1.22,32.52,Poor
+2026-03-02,Chhattisgarh,Korba,Katghora,69.3,101.49,48.09,18.53,1.12,39.54,Moderate
+2026-03-02,Chhattisgarh,Raigarh,Raigarh City,114.48,186.41,59.04,19.27,1.56,55.87,Poor
+2026-03-02,Chhattisgarh,Raigarh,Tamnar Industrial,113.9,191.26,20.02,8.82,1.6,36.35,Poor
+2026-03-02,Chhattisgarh,Raigarh,Kharsia,156.28,229.87,13.12,35.92,1.03,40.63,Very Poor
+2026-03-02,Chhattisgarh,Raigarh,Dharamjaigarh,122.12,197.7,10.96,21.69,1.36,53.36,Very Poor
+2026-03-03,Chhattisgarh,Raipur,Raipur Central,132.34,160.41,24.97,17.56,1.53,26.73,Very Poor
+2026-03-03,Chhattisgarh,Raipur,Bhanpuri Industrial,57.66,135.11,10.44,39.92,1.35,59.71,Satisfactory
+2026-03-03,Chhattisgarh,Raipur,Naya Raipur,70.67,91.52,46.89,34.2,1.44,18.57,Moderate
+2026-03-03,Chhattisgarh,Raipur,Birgaon,141.78,207.92,42.93,31.81,1.58,46.82,Very Poor
+2026-03-03,Chhattisgarh,Bilaspur,Bilaspur City,38.73,87.99,13.88,19.26,0.97,13.96,Satisfactory
+2026-03-03,Chhattisgarh,Bilaspur,Sipat Thermal,79.07,105.73,50.41,38.17,0.5,67.31,Moderate
+2026-03-03,Chhattisgarh,Bilaspur,Tifra,106.0,143.97,13.84,22.52,1.51,52.43,Poor
+2026-03-03,Chhattisgarh,Bilaspur,Takhatpur,32.79,57.16,30.14,15.34,0.73,26.86,Satisfactory
+2026-03-03,Chhattisgarh,Durg,Bhilai Steel Plant,149.54,225.29,30.26,36.71,0.85,38.59,Very Poor
+2026-03-03,Chhattisgarh,Durg,Durg City,60.03,118.46,58.95,26.12,0.9,48.87,Moderate
+2026-03-03,Chhattisgarh,Durg,Charoda,44.05,117.37,35.15,20.73,1.22,47.49,Satisfactory
+2026-03-03,Chhattisgarh,Durg,Kumhari,36.13,97.08,22.1,29.99,1.55,58.24,Satisfactory
+2026-03-03,Chhattisgarh,Korba,Korba Town,110.64,161.85,17.14,32.14,0.78,39.8,Poor
+2026-03-03,Chhattisgarh,Korba,NTPC Korba,69.06,97.09,41.48,6.9,1.45,29.06,Moderate
+2026-03-03,Chhattisgarh,Korba,BALCO,25.02,75.69,12.34,14.67,1.39,13.76,Good
+2026-03-03,Chhattisgarh,Korba,Katghora,155.1,175.33,22.34,30.93,0.84,16.11,Very Poor
+2026-03-03,Chhattisgarh,Raigarh,Raigarh City,80.84,117.06,52.14,15.97,1.5,63.51,Moderate
+2026-03-03,Chhattisgarh,Raigarh,Tamnar Industrial,92.24,166.84,28.87,38.74,0.53,51.22,Poor
+2026-03-03,Chhattisgarh,Raigarh,Kharsia,101.54,144.8,41.64,29.63,0.41,20.02,Poor
+2026-03-03,Chhattisgarh,Raigarh,Dharamjaigarh,135.52,195.51,58.3,31.64,1.73,52.15,Very Poor
+2026-03-04,Chhattisgarh,Raipur,Raipur Central,71.2,97.52,49.09,27.55,0.47,31.6,Moderate
+2026-03-04,Chhattisgarh,Raipur,Bhanpuri Industrial,173.3,223.33,31.64,21.02,0.69,32.12,Very Poor
+2026-03-04,Chhattisgarh,Raipur,Naya Raipur,82.32,105.46,48.38,19.58,1.55,61.02,Moderate
+2026-03-04,Chhattisgarh,Raipur,Birgaon,57.86,117.3,33.61,35.81,0.7,50.67,Satisfactory
+2026-03-04,Chhattisgarh,Bilaspur,Bilaspur City,119.2,156.92,16.83,27.81,1.43,28.94,Poor
+2026-03-04,Chhattisgarh,Bilaspur,Sipat Thermal,124.95,168.66,45.66,11.97,1.65,27.24,Very Poor
+2026-03-04,Chhattisgarh,Bilaspur,Tifra,82.01,105.49,15.58,23.06,0.77,60.13,Moderate
+2026-03-04,Chhattisgarh,Bilaspur,Takhatpur,27.28,70.02,26.87,5.68,0.57,34.82,Good
+2026-03-04,Chhattisgarh,Durg,Bhilai Steel Plant,101.39,145.65,36.55,25.83,0.41,37.85,Poor
+2026-03-04,Chhattisgarh,Durg,Durg City,174.34,225.48,43.88,15.92,1.48,56.38,Very Poor
+2026-03-04,Chhattisgarh,Durg,Charoda,105.8,184.36,16.28,5.59,1.48,58.43,Poor
+2026-03-04,Chhattisgarh,Durg,Kumhari,43.63,79.57,10.88,15.27,1.48,41.08,Satisfactory
+2026-03-04,Chhattisgarh,Korba,Korba Town,78.95,121.26,10.07,15.49,1.31,68.45,Moderate
+2026-03-04,Chhattisgarh,Korba,NTPC Korba,156.29,177.71,54.93,32.41,1.49,37.48,Very Poor
+2026-03-04,Chhattisgarh,Korba,BALCO,86.69,124.87,13.28,12.99,0.75,39.04,Moderate
+2026-03-04,Chhattisgarh,Korba,Katghora,140.85,189.28,12.89,38.52,1.72,57.11,Very Poor
+2026-03-04,Chhattisgarh,Raigarh,Raigarh City,178.66,231.32,58.14,7.65,0.91,23.52,Very Poor
+2026-03-04,Chhattisgarh,Raigarh,Tamnar Industrial,55.35,83.8,41.12,32.35,1.21,18.82,Satisfactory
+2026-03-04,Chhattisgarh,Raigarh,Kharsia,150.72,208.88,29.41,28.59,0.76,30.71,Very Poor
+2026-03-04,Chhattisgarh,Raigarh,Dharamjaigarh,167.21,204.64,33.5,36.15,1.39,13.73,Very Poor
+2026-03-05,Chhattisgarh,Raipur,Raipur Central,47.83,68.3,41.55,20.67,0.59,67.48,Satisfactory
+2026-03-05,Chhattisgarh,Raipur,Bhanpuri Industrial,107.1,141.61,35.03,28.79,0.51,26.48,Poor
+2026-03-05,Chhattisgarh,Raipur,Naya Raipur,150.08,197.66,37.33,20.15,0.46,19.94,Very Poor
+2026-03-05,Chhattisgarh,Raipur,Birgaon,94.06,126.61,12.5,34.53,1.77,57.59,Poor
+2026-03-05,Chhattisgarh,Bilaspur,Bilaspur City,157.34,191.86,58.03,11.89,1.73,69.69,Very Poor
+2026-03-05,Chhattisgarh,Bilaspur,Sipat Thermal,135.32,214.19,38.48,14.08,1.01,45.61,Very Poor
+2026-03-05,Chhattisgarh,Bilaspur,Tifra,36.33,93.67,59.06,11.65,1.51,64.47,Satisfactory
+2026-03-05,Chhattisgarh,Bilaspur,Takhatpur,171.27,248.88,36.07,39.21,1.46,19.7,Very Poor
+2026-03-05,Chhattisgarh,Durg,Bhilai Steel Plant,98.92,162.02,22.37,27.42,1.33,19.76,Poor
+2026-03-05,Chhattisgarh,Durg,Durg City,112.59,178.89,34.94,5.42,0.41,31.42,Poor
+2026-03-05,Chhattisgarh,Durg,Charoda,168.56,202.28,41.72,12.77,0.85,60.88,Very Poor
+2026-03-05,Chhattisgarh,Durg,Kumhari,137.97,163.7,31.44,6.02,1.07,49.75,Very Poor
+2026-03-05,Chhattisgarh,Korba,Korba Town,43.37,80.7,29.89,37.18,1.79,12.69,Satisfactory
+2026-03-05,Chhattisgarh,Korba,NTPC Korba,142.96,185.26,29.62,31.4,1.69,67.06,Very Poor
+2026-03-05,Chhattisgarh,Korba,BALCO,114.45,155.88,49.38,13.79,1.19,31.51,Poor
+2026-03-05,Chhattisgarh,Korba,Katghora,126.78,161.2,19.58,37.14,0.54,40.36,Very Poor
+2026-03-05,Chhattisgarh,Raigarh,Raigarh City,59.23,81.57,11.8,11.13,1.61,26.95,Satisfactory
+2026-03-05,Chhattisgarh,Raigarh,Tamnar Industrial,172.32,227.22,31.83,25.3,1.12,55.53,Very Poor
+2026-03-05,Chhattisgarh,Raigarh,Kharsia,68.79,109.97,54.7,38.13,1.65,35.17,Moderate
+2026-03-05,Chhattisgarh,Raigarh,Dharamjaigarh,145.96,194.54,34.88,12.16,1.23,21.17,Very Poor
+2026-03-06,Chhattisgarh,Raipur,Raipur Central,76.39,147.69,20.35,7.49,0.5,66.45,Moderate
+2026-03-06,Chhattisgarh,Raipur,Bhanpuri Industrial,103.57,148.14,50.54,34.25,0.87,51.62,Poor
+2026-03-06,Chhattisgarh,Raipur,Naya Raipur,144.52,203.8,17.58,35.66,1.15,26.95,Very Poor
+2026-03-06,Chhattisgarh,Raipur,Birgaon,90.91,113.16,16.39,31.79,0.4,34.99,Poor
+2026-03-06,Chhattisgarh,Bilaspur,Bilaspur City,105.99,129.27,58.65,12.91,0.83,28.24,Poor
+2026-03-06,Chhattisgarh,Bilaspur,Sipat Thermal,60.71,80.8,46.47,38.84,0.71,49.78,Moderate
+2026-03-06,Chhattisgarh,Bilaspur,Tifra,139.99,210.9,31.13,15.6,0.86,52.76,Very Poor
+2026-03-06,Chhattisgarh,Bilaspur,Takhatpur,151.6,182.5,28.55,36.57,1.53,69.09,Very Poor
+2026-03-06,Chhattisgarh,Durg,Bhilai Steel Plant,141.91,185.5,39.53,28.14,0.51,42.67,Very Poor
+2026-03-06,Chhattisgarh,Durg,Durg City,134.94,164.98,49.03,25.43,1.73,12.55,Very Poor
+2026-03-06,Chhattisgarh,Durg,Charoda,66.13,122.22,24.83,30.0,1.46,16.15,Moderate
+2026-03-06,Chhattisgarh,Durg,Kumhari,104.65,155.18,28.46,37.65,1.56,51.83,Poor
+2026-03-06,Chhattisgarh,Korba,Korba Town,135.72,183.42,56.05,29.31,1.42,61.7,Very Poor
+2026-03-06,Chhattisgarh,Korba,NTPC Korba,67.48,135.91,19.76,17.09,0.87,68.71,Moderate
+2026-03-06,Chhattisgarh,Korba,BALCO,157.76,219.83,46.35,24.67,1.73,39.78,Very Poor
+2026-03-06,Chhattisgarh,Korba,Katghora,83.98,113.76,49.31,30.71,0.94,11.51,Moderate
+2026-03-06,Chhattisgarh,Raigarh,Raigarh City,155.04,175.73,45.18,38.96,1.01,24.1,Very Poor
+2026-03-06,Chhattisgarh,Raigarh,Tamnar Industrial,134.26,203.28,37.32,38.85,0.47,40.29,Very Poor
+2026-03-06,Chhattisgarh,Raigarh,Kharsia,136.36,208.12,18.96,33.0,1.17,33.79,Very Poor
+2026-03-06,Chhattisgarh,Raigarh,Dharamjaigarh,45.42,117.33,17.86,15.84,0.81,62.28,Satisfactory
+2026-03-07,Chhattisgarh,Raipur,Raipur Central,129.27,197.07,22.52,26.87,1.2,59.97,Very Poor
+2026-03-07,Chhattisgarh,Raipur,Bhanpuri Industrial,165.44,186.17,43.7,6.81,1.17,27.26,Very Poor
+2026-03-07,Chhattisgarh,Raipur,Naya Raipur,72.55,113.73,41.06,16.69,1.43,34.27,Moderate
+2026-03-07,Chhattisgarh,Raipur,Birgaon,35.59,102.62,24.29,20.15,1.36,29.95,Satisfactory
+2026-03-07,Chhattisgarh,Bilaspur,Bilaspur City,33.77,76.21,57.22,27.46,1.34,47.94,Satisfactory
+2026-03-07,Chhattisgarh,Bilaspur,Sipat Thermal,55.84,100.94,47.55,8.55,0.79,26.58,Satisfactory
+2026-03-07,Chhattisgarh,Bilaspur,Tifra,91.96,170.79,13.38,23.15,0.65,68.24,Poor
+2026-03-07,Chhattisgarh,Bilaspur,Takhatpur,42.56,86.78,46.89,29.66,0.99,30.79,Satisfactory
+2026-03-07,Chhattisgarh,Durg,Bhilai Steel Plant,86.63,122.49,20.27,21.91,0.78,27.25,Moderate
+2026-03-07,Chhattisgarh,Durg,Durg City,126.8,204.91,40.18,7.69,0.51,67.09,Very Poor
+2026-03-07,Chhattisgarh,Durg,Charoda,71.08,96.6,39.95,26.83,1.31,26.04,Moderate
+2026-03-07,Chhattisgarh,Durg,Kumhari,27.34,105.24,22.54,28.66,1.39,46.6,Good
+2026-03-07,Chhattisgarh,Korba,Korba Town,73.5,109.77,39.88,35.31,1.73,16.35,Moderate
+2026-03-07,Chhattisgarh,Korba,NTPC Korba,49.0,125.68,46.83,35.9,0.68,45.26,Satisfactory
+2026-03-07,Chhattisgarh,Korba,BALCO,133.68,194.48,30.41,5.54,1.22,25.19,Very Poor
+2026-03-07,Chhattisgarh,Korba,Katghora,94.79,172.24,29.95,34.39,0.66,50.35,Poor
+2026-03-07,Chhattisgarh,Raigarh,Raigarh City,176.44,202.55,10.42,20.18,0.53,54.9,Very Poor
+2026-03-07,Chhattisgarh,Raigarh,Tamnar Industrial,166.76,212.8,22.94,20.2,1.41,10.54,Very Poor
+2026-03-07,Chhattisgarh,Raigarh,Kharsia,116.37,173.16,41.88,13.47,1.4,15.48,Poor
+2026-03-07,Chhattisgarh,Raigarh,Dharamjaigarh,55.89,128.54,46.94,5.48,0.75,22.86,Satisfactory
+2026-03-08,Chhattisgarh,Raipur,Raipur Central,66.97,101.83,13.13,21.06,1.43,46.4,Moderate
+2026-03-08,Chhattisgarh,Raipur,Bhanpuri Industrial,129.3,154.16,57.57,34.35,1.53,59.38,Very Poor
+2026-03-08,Chhattisgarh,Raipur,Naya Raipur,169.57,222.23,20.01,26.59,1.44,54.28,Very Poor
+2026-03-08,Chhattisgarh,Raipur,Birgaon,105.82,129.93,28.56,37.23,1.22,42.3,Poor
+2026-03-08,Chhattisgarh,Bilaspur,Bilaspur City,66.67,108.78,54.77,28.33,1.5,37.26,Moderate
+2026-03-08,Chhattisgarh,Bilaspur,Sipat Thermal,122.69,157.59,45.27,19.97,1.02,48.96,Very Poor
+2026-03-08,Chhattisgarh,Bilaspur,Tifra,170.12,193.96,51.24,15.23,1.02,11.31,Very Poor
+2026-03-08,Chhattisgarh,Bilaspur,Takhatpur,71.66,121.82,12.81,22.19,1.7,16.32,Moderate
+2026-03-08,Chhattisgarh,Durg,Bhilai Steel Plant,143.49,188.07,42.76,14.11,0.62,19.63,Very Poor
+2026-03-08,Chhattisgarh,Durg,Durg City,35.93,67.07,43.21,35.86,1.54,51.11,Satisfactory
+2026-03-08,Chhattisgarh,Durg,Charoda,42.12,79.47,25.49,13.75,1.12,42.13,Satisfactory
+2026-03-08,Chhattisgarh,Durg,Kumhari,80.32,121.54,51.43,32.63,0.83,64.83,Moderate
+2026-03-08,Chhattisgarh,Korba,Korba Town,172.69,212.29,27.72,22.7,1.72,62.58,Very Poor
+2026-03-08,Chhattisgarh,Korba,NTPC Korba,40.9,84.46,37.67,22.61,0.67,61.53,Satisfactory
+2026-03-08,Chhattisgarh,Korba,BALCO,129.93,200.2,52.94,31.19,1.01,46.63,Very Poor
+2026-03-08,Chhattisgarh,Korba,Katghora,49.86,110.28,18.96,29.29,0.72,17.05,Satisfactory
+2026-03-08,Chhattisgarh,Raigarh,Raigarh City,50.62,70.74,45.94,30.63,1.12,19.68,Satisfactory
+2026-03-08,Chhattisgarh,Raigarh,Tamnar Industrial,37.95,59.1,18.29,36.18,0.74,31.26,Satisfactory
+2026-03-08,Chhattisgarh,Raigarh,Kharsia,41.33,74.67,35.96,26.27,0.74,13.46,Satisfactory
+2026-03-08,Chhattisgarh,Raigarh,Dharamjaigarh,85.61,119.66,20.98,38.6,1.26,43.41,Moderate
+2026-03-09,Chhattisgarh,Raipur,Raipur Central,89.45,135.18,37.05,29.38,1.38,20.3,Moderate
+2026-03-09,Chhattisgarh,Raipur,Bhanpuri Industrial,102.52,147.23,53.53,27.1,1.15,16.92,Poor
+2026-03-09,Chhattisgarh,Raipur,Naya Raipur,118.87,145.91,26.86,10.0,1.37,22.38,Poor
+2026-03-09,Chhattisgarh,Raipur,Birgaon,85.74,159.48,20.22,22.77,0.99,11.09,Moderate
+2026-03-09,Chhattisgarh,Bilaspur,Bilaspur City,147.88,172.02,33.71,24.62,1.28,51.32,Very Poor
+2026-03-09,Chhattisgarh,Bilaspur,Sipat Thermal,64.26,84.86,46.17,23.75,1.57,59.28,Moderate
+2026-03-09,Chhattisgarh,Bilaspur,Tifra,155.72,204.82,26.68,32.7,1.03,21.01,Very Poor
+2026-03-09,Chhattisgarh,Bilaspur,Takhatpur,157.52,230.47,33.32,7.65,0.94,58.21,Very Poor
+2026-03-09,Chhattisgarh,Durg,Bhilai Steel Plant,164.77,196.98,13.35,35.71,0.95,42.51,Very Poor
+2026-03-09,Chhattisgarh,Durg,Durg City,175.05,199.04,42.42,7.59,0.93,58.23,Very Poor
+2026-03-09,Chhattisgarh,Durg,Charoda,92.19,172.02,37.95,16.24,0.71,31.03,Poor
+2026-03-09,Chhattisgarh,Durg,Kumhari,82.74,106.87,28.48,21.25,1.41,49.4,Moderate
+2026-03-09,Chhattisgarh,Korba,Korba Town,134.86,155.36,20.88,28.16,1.08,10.32,Very Poor
+2026-03-09,Chhattisgarh,Korba,NTPC Korba,149.7,216.07,37.42,7.33,1.47,45.02,Very Poor
+2026-03-09,Chhattisgarh,Korba,BALCO,146.2,211.31,50.15,23.13,0.6,50.27,Very Poor
+2026-03-09,Chhattisgarh,Korba,Katghora,121.17,185.71,18.49,11.82,1.65,55.0,Very Poor
+2026-03-09,Chhattisgarh,Raigarh,Raigarh City,165.78,231.3,39.86,27.89,1.64,44.73,Very Poor
+2026-03-09,Chhattisgarh,Raigarh,Tamnar Industrial,123.02,152.41,33.7,30.07,0.78,22.14,Very Poor
+2026-03-09,Chhattisgarh,Raigarh,Kharsia,73.64,108.13,20.75,19.87,1.67,40.42,Moderate
+2026-03-09,Chhattisgarh,Raigarh,Dharamjaigarh,54.13,78.75,44.81,18.4,1.55,49.57,Satisfactory
+2026-03-10,Chhattisgarh,Raipur,Raipur Central,148.42,184.73,44.62,14.24,1.71,48.18,Very Poor
+2026-03-10,Chhattisgarh,Raipur,Bhanpuri Industrial,75.3,111.47,19.55,29.31,0.71,45.72,Moderate
+2026-03-10,Chhattisgarh,Raipur,Naya Raipur,66.02,125.74,50.75,32.23,1.47,21.26,Moderate
+2026-03-10,Chhattisgarh,Raipur,Birgaon,38.7,100.64,28.42,20.13,0.44,25.57,Satisfactory
+2026-03-10,Chhattisgarh,Bilaspur,Bilaspur City,30.22,102.97,22.17,24.51,0.45,50.01,Satisfactory
+2026-03-10,Chhattisgarh,Bilaspur,Sipat Thermal,75.07,148.94,54.41,16.39,1.66,69.77,Moderate
+2026-03-10,Chhattisgarh,Bilaspur,Tifra,152.94,223.63,22.45,25.18,0.49,15.7,Very Poor
+2026-03-10,Chhattisgarh,Bilaspur,Takhatpur,179.83,219.43,47.41,33.23,1.6,69.86,Very Poor
+2026-03-10,Chhattisgarh,Durg,Bhilai Steel Plant,62.43,84.85,30.56,9.55,0.43,31.63,Moderate
+2026-03-10,Chhattisgarh,Durg,Durg City,146.48,200.45,25.64,27.9,0.72,10.86,Very Poor
+2026-03-10,Chhattisgarh,Durg,Charoda,143.47,200.9,48.12,6.36,1.57,47.17,Very Poor
+2026-03-10,Chhattisgarh,Durg,Kumhari,112.33,169.8,53.22,25.54,1.21,69.44,Poor
+2026-03-10,Chhattisgarh,Korba,Korba Town,142.29,188.83,45.37,18.62,0.72,45.81,Very Poor
+2026-03-10,Chhattisgarh,Korba,NTPC Korba,168.87,244.62,27.1,23.47,0.7,69.74,Very Poor
+2026-03-10,Chhattisgarh,Korba,BALCO,177.07,236.04,50.22,30.03,1.23,13.2,Very Poor
+2026-03-10,Chhattisgarh,Korba,Katghora,95.49,155.98,43.88,18.06,1.72,20.04,Poor
+2026-03-10,Chhattisgarh,Raigarh,Raigarh City,102.56,164.01,44.86,27.7,0.79,19.37,Poor
+2026-03-10,Chhattisgarh,Raigarh,Tamnar Industrial,123.57,179.53,18.97,29.68,1.04,50.07,Very Poor
+2026-03-10,Chhattisgarh,Raigarh,Kharsia,154.79,184.98,10.96,32.27,1.25,51.98,Very Poor
+2026-03-10,Chhattisgarh,Raigarh,Dharamjaigarh,154.91,223.08,58.05,23.76,1.08,34.11,Very Poor

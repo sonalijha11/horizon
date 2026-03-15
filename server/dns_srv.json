@@ -1,0 +1,1 @@
+[{"name":"ac-nfzyu6f-shard-00-02.a2pkiqn.mongodb.net","port":27017,"priority":0,"weight":0,"type":"SRV"},{"name":"ac-nfzyu6f-shard-00-01.a2pkiqn.mongodb.net","port":27017,"priority":0,"weight":0,"type":"SRV"},{"name":"ac-nfzyu6f-shard-00-00.a2pkiqn.mongodb.net","port":27017,"priority":0,"weight":0,"type":"SRV"}]
